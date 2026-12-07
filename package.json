@@ -2,6 +2,7 @@
   "name": "coffee-recipe-planner",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,18 +10,18 @@
     "test": "node --import ./tests/register.mjs --test tests/*.test.mjs"
   },
   "dependencies": {
-    "next": "16.3.2",
+    "next": "16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.3",
-    "@types/node": "26.2.0",
-    "@types/react": "19.2.18",
-    "@types/react-dom": "19.2.5",
-    "eslint": "10.9.1",
-    "eslint-config-next": "16.3.2",
-    "tailwindcss": "4.3.3",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2"
   },
   "type": "module",

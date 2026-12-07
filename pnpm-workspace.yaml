@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - '@next/eslint-plugin-next@16.5.1'
+  - eslint-config-next@16.5.1
