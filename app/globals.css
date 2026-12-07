@@ -1782,6 +1782,7 @@ footer a {
 }
 
 .focus-progress {
+  --focus-progress: 0%;
   display: flex;
   position: relative;
   width: 100%;
