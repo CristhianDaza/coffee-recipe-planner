@@ -323,7 +323,13 @@ export function BrewFocus(props: BrewFocusProps) {
     <div className="brew-focus" role="dialog" aria-modal="true" aria-label={`Preparación de ${method.name}`}>
       <div className="focus-top">
         <div><span>PREPARANDO</span><h2>{method.name} · {flavor}</h2></div>
-        <button onClick={onClose} aria-label="Cerrar preparación"><Icon name="close" /></button>
+        <div className="focus-top-controls">
+          <div className="focus-mobile-timer" aria-hidden="true">
+            <span>{running ? "TRANSCURRIDO" : seconds > 0 ? "EN PAUSA" : "LISTO"}</span>
+            <strong>{timeLabel}</strong>
+          </div>
+          <button onClick={onClose} aria-label="Cerrar preparación"><Icon name="close" /></button>
+        </div>
       </div>
       <div className="focus-body">
         <div className="focus-timer">

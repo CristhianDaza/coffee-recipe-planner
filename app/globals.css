@@ -1650,6 +1650,17 @@ footer a {
   min-width: 0;
 }
 
+.focus-top-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.focus-mobile-timer {
+  display: none;
+}
+
 .focus-timer {
   text-align: center;
 }
@@ -2304,6 +2315,9 @@ footer a {
   .header-actions { gap: 6px; }
   .saved-button { padding-inline: 8px; }
   .focus-top { padding-bottom: 12px; }
+  .focus-mobile-timer { display: grid; text-align: right; gap: 2px; }
+  .focus-mobile-timer span { font-size: 9px; letter-spacing: 0.5px; }
+  .focus-mobile-timer strong { font-size: 24px; line-height: 1; font-variant-numeric: tabular-nums; }
   .focus-timer > strong { margin: 8px 0 16px; }
   .focus-actions { padding-bottom: env(safe-area-inset-bottom); }
 }
